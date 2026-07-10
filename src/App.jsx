@@ -3,8 +3,7 @@ import './App.css';
 const HeaderSimple = () => {
 return (
 <header className="dev-header">
-<h2>DEVIANT-COUNTER</h2>
-<p>Panel de Control v1.0.0</p>
+<h2>CONTADOR INSANO</h2>
 </header>
 );
 };
