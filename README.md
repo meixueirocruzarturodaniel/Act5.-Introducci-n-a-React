@@ -63,3 +63,4 @@ La uso 2 veces, primero para que el contador inicie en 0 y los valores vallan ca
 https://github.com/meixueirocruzarturodaniel/-t3_act5_react
 
 **e) Enlace gitpages
+https://meixueirocruzarturodaniel.github.io/-t3_act5_react/
